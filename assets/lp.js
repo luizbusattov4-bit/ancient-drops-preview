@@ -1,6 +1,6 @@
 /* Skaal Ancient Drops · página DTC 2.0 */
 (function () {
-  var VER = 'r4';
+  var VER = 'r5';
   var mq = window.matchMedia('(max-width: 760px)');
   var $ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var clamp = function (n) { return n < 0 ? 0 : n > 1 ? 1 : n; };
