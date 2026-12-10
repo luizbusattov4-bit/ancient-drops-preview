@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Skaal Ancient Drops</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/g1.webp">
+<link rel="stylesheet" href="assets/lp.css?v=r4">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 6.5h11v10h-11zM13.5 10h4l3 3.2v3.3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 2.8v5.4c0 4.6-3.1 8-7.5 9.8-4.4-1.800-7.5-5.2-7.5-9.800V5.800z"/><path d="M8.800 12l2.300 2.300 4.200-4.600"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.500" width="14" height="10" rx="2"/><path d="M8.500 10.500V8a3.500 3.500 0 017 0v2.500"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.500c3.300 4 5.500 6.900 5.500 10a5.500 5.500 0 01-11 0c0-3.100 2.200-6 5.500-10z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-14 14zM5 19l8-8"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9.500 3.500h5M10.500 3.500v6L5 19a1.500 1.500 0 001.300 2.200h11.400A1.500 1.500 0 0019 19l-5.500-9.500v-6M8 15h8"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path d="M3 18.500h18M6.500 18.500a5.500 5.500 0 0111 0M12 6v3M4.900 10.900l2.100 2.100M19.100 10.900L17 13"/></symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4.500" r="1.700"/><path d="M10 21l2-6-2.500-2.500 1-5 3.500 1 2 3 3 1M7 12l1.500-4.500L11 7.500M14 15.500l2 5.500"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.500 14.500A8 8 0 019.500 4.500a8 8 0 1010 10z"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12c0-3.500-2.500-6-6.500-6 0 3.500 2.500 6 6.500 6zM12 14.500c0-3 2.300-5.500 6.500-5.500 0 3-2.300 5.500-6.500 5.500z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5.500 13.500H12L11 21l7.500-10.500H12z"/></symbol>
+    <symbol id="i-mind" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3.500v3M12 17.500v3M3.500 12h3M17.500 12h3M6 6l2.100 2.100M15.900 15.900L18 18M18 6l-2.100 2.100M8.100 15.900L6 18"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><rect x="3.500" y="8.500" width="17" height="7" rx="3.500" transform="rotate(-35 12 12)"/><path d="M9.800 8.900l4.400 6.200"/></symbol>
+    <symbol id="i-joint" viewBox="0 0 24 24"><path d="M9 3v5.500a3 3 0 006 0V3M9 21v-5.500a3 3 0 016 0V21"/><circle cx="12" cy="12" r="1.200"/><path d="M5 10.500c-.8 1-.8 2 0 3M19 10.500c.8 1 .8 2 0 3"/></symbol>
+    <symbol id="i-hex" viewBox="0 0 24 24"><path d="M12 3l7.500 4.500v9L12 21l-7.500-4.500v-9z"/><circle cx="12" cy="12" r="2.500"/></symbol>
+    <symbol id="i-nothc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M6 18L18 6M12 7c1.500 2 2 3.500 2 5s-.8 2.500-2 3.500c-1.200-1-2-2-2-3.500s.5-3 2-5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.500-5.600-6.500-10.500a6.500 6.500 0 0113 0C18.500 15.400 12 21 12 21z"/><circle cx="12" cy="10.500" r="2.300"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.800l2.700 5.900 6.400.7-4.800 4.300 1.400 6.300L12 16.800 6.300 20l1.400-6.300-4.800-4.300 6.400-.7z"/></symbol>
+  </defs>
+</svg>
+
+<div class="bar"><b>¡Venta exclusiva por tiempo limitado!</b>¡Compra ahora y obtén hasta un 70% de descuento + envío gratis a EE. UU. hoy!</div>
+
+<header class="top"><a href="#" aria-label="Skaal"><img src="assets/logo-teal.png" alt="Skaal" width="150" height="42"></a></header>
+
+<!-- ============ PRIMEIRA DOBRA: galeria + oferta ============ -->
+<section class="buy" id="skn-oferta">
+  <div class="wrap buy-grid">
+    <div class="gal" id="gal">
+      <div class="gal-frame">
+        <div class="gal-track" id="galTrack">
+
+          <div class="slide s1">
+            <div class="s1-media"><video muted loop playsinline preload="none" poster="assets/g1.webp" data-src="assets/g1.mp4"></video></div>
+            <ul class="s1-tiles">
+              <li><svg class="ic"><use href="#i-joint"/></svg><span>Actúa sobre la <b>Inflamación Articular Profunda</b></span></li>
+              <li><svg class="ic"><use href="#i-walk"/></svg><span>Ayuda a liberar la <b>Rigidez Articular Matutina</b></span></li>
+              <li><svg class="ic"><use href="#i-moon"/></svg><span>Favorece la <b>Movilidad y un Sueño Reparador</b></span></li>
+            </ul>
+            <ul class="s1-strip">
+              <li><svg class="ic"><use href="#i-leaf"/></svg><span><b>1.200 mg</b>por frasco</span></li>
+              <li><svg class="ic"><use href="#i-hex"/></svg><span><b>Más de 13</b>cannabinoides</span></li>
+              <li><svg class="ic"><use href="#i-nothc"/></svg><span><b>Sin</b>THC</span></li>
+            </ul>
+          </div>
+
+          <div class="slide s2">
+            <img class="s2-ph" src="assets/jardin-m.webp" alt="" loading="lazy">
+            <div class="s2-in">
+              <h3>El aceite sagrado <em>del alivio</em></h3>
+              <ul>
+                <li><svg class="ic"><use href="#i-sun"/></svg><span><b>Movilidad matutina</b>Levántate y comienza tu día sin una rutina de "calentamiento".</span></li>
+                <li><svg class="ic"><use href="#i-joint"/></svg><span><b>Comodidad articular durante todo el día</b>Siéntate, ponte de pie y muévete sin esa molestia aguda.</span></li>
+                <li><svg class="ic"><use href="#i-walk"/></svg><span><b>Mayor confianza en el movimiento</b>Confía en tus articulaciones para acompañarte en cada paso.</span></li>
+                <li><svg class="ic"><use href="#i-moon"/></svg><span><b>Descanso más profundo</b>Duerme tranquilamente durante la noche, sin esas molestias persistentes.</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="slide s3">
+            <img class="s3-ph" src="assets/janet.webp" alt="Janet M." loading="lazy">
+            <figure class="s3-card">
+              <figcaption><i class="mono">JM</i><span><b>Janet M. · 62</b><small><svg class="ic"><use href="#i-check"/></svg>Compradora verificada</small></span></figcaption>
+              <span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+              <blockquote>"La rigidez matutina dejó de controlar mi día."</blockquote>
+              <p class="s3-sub">Por fin puedo moverme sin temor en cada paso.</p>
+              <p>He lidiado con la rigidez articular durante años. Levantarme de la cama e incluso tareas simples, como caminar o subir escaleras, eran dolorosas. Después de unas semanas con Ancient Drops, noté una verdadera diferencia. La rigidez matutina se fue y ahora me siento más cómoda y activa durante todo el día. ¡Me alegra mucho haberlo encontrado!</p>
+            </figure>
+          </div>
+
+          <div class="slide s4">
+            <div class="s4-head"><span></span><span class="us"><img src="assets/logo-cream.png" alt="Skaal"><small>Ancient Drops</small></span><span>Otras marcas</span></div>
+            <ul class="s4-rows">
+              <li><span class="us"><svg class="ic"><use href="#i-check"/></svg><b>1.200 mg</b> por frasco</span><span><svg class="ic"><use href="#i-x"/></svg>Dosis baja (2–4 mg)</span></li>
+              <li><span class="us"><svg class="ic"><use href="#i-check"/></svg><b>Más de 13</b> cannabinoides</span><span><svg class="ic"><use href="#i-x"/></svg>Cantidad limitada de cannabinoides</span></li>
+              <li><span class="us"><svg class="ic"><use href="#i-check"/></svg><b>Sin</b> THC</span><span><svg class="ic"><use href="#i-x"/></svg>Puede contener THC</span></li>
+              <li><span class="us"><svg class="ic"><use href="#i-check"/></svg><b>Formato líquido</b> (gotas)</span><span><svg class="ic"><use href="#i-x"/></svg>En pastilla o cápsula</span></li>
+              <li><span class="us"><svg class="ic"><use href="#i-check"/></svg><b>Probado</b> por un tercero</span><span><svg class="ic"><use href="#i-x"/></svg>Sin transparencia en las pruebas</span></li>
+              <li><span class="us"><svg class="ic"><use href="#i-check"/></svg><b>Garantía</b> de 365 días</span><span><svg class="ic"><use href="#i-x"/></svg>Reembolso limitado o inexistente</span></li>
+            </ul>
+          </div>
+
+          <div class="slide s5">
+            <img class="s5-label" src="assets/etiqueta.webp" alt="Información del suplemento" loading="lazy">
+            <div class="s5-uso">
+              <h3>Modo de uso <em>sugerido</em></h3>
+              <p><svg class="ic"><use href="#i-drop"/></svg><span>Tome 1 gotero lleno al día debajo de la lengua durante 90 segundos. <b>Mayor absorción y mejores resultados.</b></span></p>
+            </div>
+            <ul class="s5-badges">
+              <li><svg class="ic"><use href="#i-flask"/></svg>Probado por un tercero</li>
+              <li><svg class="ic"><use href="#i-nothc"/></svg>Sin THC</li>
+              <li><svg class="ic"><use href="#i-leaf"/></svg>Cáñamo de espectro completo</li>
+              <li><svg class="ic"><use href="#i-pin"/></svg>Fabricado en EE. UU.</li>
+              <li><svg class="ic"><use href="#i-shield"/></svg>Garantía de 365 días</li>
+            </ul>
+          </div>
+
+          <div class="slide s6">
+            <img class="kit on" data-kit="1" src="assets/kit-3.webp" alt="3 frascos de Skaal Ancient Drops" loading="lazy">
+            <img class="kit" data-kit="0" src="assets/kit-1.webp" alt="1 frasco de Skaal Ancient Drops" loading="lazy">
+            <img class="kit" data-kit="2" src="assets/kit-5.webp" alt="5 frascos de Skaal Ancient Drops" loading="lazy">
+            <div class="s6-seal"><small>Garantía de</small><b>365 días</b><small>sin riesgos</small></div>
+          </div>
+
+        </div>
+        <button class="gal-nav prev" type="button" aria-label="Anterior"><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <button class="gal-nav next" type="button" aria-label="Siguiente"><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </div>
+      <div class="thumbs" id="galThumbs">
+        <button type="button" class="on" aria-label="Foto 1"><img src="assets/g1.webp" alt=""></button>
+        <button type="button" aria-label="Foto 2"><img src="assets/jardin-m.webp" alt="" loading="lazy"></button>
+        <button type="button" aria-label="Foto 3"><img src="assets/janet.webp" alt="" loading="lazy"></button>
+        <button type="button" class="t-ink" aria-label="Foto 4"><svg class="ic"><use href="#i-check"/></svg><svg class="ic"><use href="#i-x"/></svg></button>
+        <button type="button" aria-label="Foto 5"><img src="assets/etiqueta.webp" alt="" loading="lazy"></button>
+        <button type="button" class="t-kit" aria-label="Foto 6"><img src="assets/kit-1.webp" alt="" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="buy-col">
+      <div class="rating"><span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span> <b>4.8/5</b> · basado en <u>3.463 reseñas</u></div>
+      <h1>Calma la inflamación de forma <em>natural</em> para ayudar a recuperar la comodidad y el movimiento</h1>
+      <p class="sub">Solo una dosis diaria ayuda a restablecer el equilibrio desde adentro, apoyando de forma natural la comodidad de las articulaciones, la movilidad, el sueño profundo y la claridad mental.</p>
+      <ul class="ticks solid">
+        <li><svg class="ic"><use href="#i-check"/></svg><span><b>Comodidad y energía</b> todo el día, sin picos de dolor ni bajones</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span><b>Sueño más profundo</b> y recuperación más rápida</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span><b>Menos inflamación</b>, estrés e irritabilidad causados por el dolor constante</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span><b>Pensamiento más claro</b> a medida que desaparece la niebla mental</span></li>
+      </ul>
+
+      <div class="packs" data-packs>
+        <button class="pack" type="button" data-i="0">
+          <span class="dot"></span>
+          <span class="pk-main"><b>1 frasco</b><small>$29.00 por frasco · Ahorras $150.00</small></span>
+          <span class="pk-price"><b>$29.00</b><s>$179.00</s></span>
+        </button>
+        <button class="pack on" type="button" data-i="1">
+          <i class="tag">Más popular</i>
+          <span class="dot"></span>
+          <span class="pk-main"><b>Compra 2 y llévate 1 gratis</b><small>3 frascos · $23.33 por frasco · Ahorras $467.01</small></span>
+          <span class="pk-price"><b>$69.99</b><s>$537.00</s></span>
+        </button>
+        <button class="pack" type="button" data-i="2">
+          <i class="tag quiet">Mejor valor</i>
+          <span class="dot"></span>
+          <span class="pk-main"><b>Compra 3 y llévate 2 gratis</b><small>5 frascos · $19.99 por frasco · Ahorras $795.01</small></span>
+          <span class="pk-price"><b>$99.99</b><s>$895.00</s></span>
+        </button>
+      </div>
+
+      <a class="btn btn-ink wide" data-cta href="https://tracking.jointtrick.com/click/2">Agregar al carrito · <span data-price>$69.99</span></a>
+
+      <ul class="trust" data-r>
+        <li><svg class="ic"><use href="#i-truck"/></svg>Envío gratis</li>
+        <li><svg class="ic"><use href="#i-shield"/></svg>Garantía de 365 días</li>
+        <li><svg class="ic"><use href="#i-lock"/></svg>Compra 100% única</li>
+      </ul>
+
+      <figure class="mini-quote" data-r>
+        <img src="assets/sophie.webp" alt="Sophie M." width="56" height="56" loading="lazy">
+        <div>
+          <span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+          <blockquote>"La primera semana que usé Skaal, la rigidez de mi mano empezó a desaparecer. Increíble."</blockquote>
+          <figcaption>Sophie M., Utah · Compradora verificada</figcaption>
+        </div>
+      </figure>
+
+      <div class="acc" data-r>
+        <details open><summary>Descripción<svg class="ic"><use href="#i-plus"/></svg></summary><p><b>Te presentamos Skaal Ancient Drops.</b> Una fórmula sublingual 100% natural y altamente concentrada que aporta los compuestos de espectro completo que tu cuerpo necesita para aliviar la rigidez matutina y recuperar un movimiento cómodo.</p></details>
+        <details><summary>Cómo usar<svg class="ic"><use href="#i-plus"/></svg></summary><p>1. Llena el gotero hasta la marca de 1 ml.<br>2. Coloca las gotas debajo de la lengua y mantenlas durante 90 segundos.<br>3. Traga y empieza tu mañana. Repite a la misma hora todos los días.</p></details>
+        <details><summary>Envío y garantía<svg class="ic"><use href="#i-plus"/></svg></summary><p>Compra 100% única: nunca suscripciones ni envíos automáticos ocultos. Todos los pedidos tienen envío gratis y garantía de devolución de 365 días.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>Compra única, sin suscripciones</span><span>100% vegetal y natural</span><span>Cero THC</span><span>Analizado por terceros</span><span>Hecho en EE. UU. · cGMP</span><span>Garantía de 365 días</span>
+  <span>Compra única, sin suscripciones</span><span>100% vegetal y natural</span><span>Cero THC</span><span>Analizado por terceros</span><span>Hecho en EE. UU. · cGMP</span><span>Garantía de 365 días</span>
+</div></div>
+
+<!-- ============ EL PROBLEMA ============ -->
+<section class="sec problema">
+  <div class="wrap split">
+    <div class="split-txt">
+      <p class="eyebrow" data-r>El problema</p>
+      <h2 class="h2" data-r>Por qué tus mañanas se sienten cada vez más <em>rígidas</em></h2>
+      <p class="lead" data-r>Con los años, el cuerpo pierde parte de su capacidad natural para mantener el equilibrio y la comodidad de las articulaciones. Y eso se nota primero en las cosas pequeñas.</p>
+    </div>
+    <figure class="arch" data-v><img src="assets/manos.webp" alt="" loading="lazy" width="1200" height="1500"></figure>
+  </div>
+
+  <div class="wrap">
+    <ol class="rows">
+      <li data-r><span class="num">01</span><div><h3>Te levantas rígido</h3><p>Necesitas unos minutos (o un café y mucha paciencia) antes de que el cuerpo "arranque".</p></div></li>
+      <li data-r><span class="num">02</span><div><h3>Las escaleras dan miedo</h3><p>Te agarras de la baranda, bajas un escalón a la vez y piensas dos veces antes de agacharte.</p></div></li>
+      <li data-r><span class="num">03</span><div><h3>Dejaste de hacer lo que te gusta</h3><p>El jardín, las caminatas por la mañana, jugar en el suelo con tus nietos. Poco a poco, fueron quedando atrás.</p></div></li>
+    </ol>
+
+    <div class="tried">
+      <h3 class="h3" data-r>Y lo que ya probaste <em>no alcanza</em></h3>
+      <ul>
+        <li data-r><svg class="ic"><use href="#i-x"/></svg><p><b>Cremas y pomadas:</b> actúan sobre la piel y el alivio dura unas horas. Al día siguiente, todo vuelve a empezar.</p></li>
+        <li data-r><svg class="ic"><use href="#i-x"/></svg><p><b>Pastillas genéricas:</b> muchas usan ingredientes aislados y de baja calidad, en dosis demasiado bajas para notar algo.</p></li>
+        <li data-r><svg class="ic"><use href="#i-x"/></svg><p><b>Analgésicos de farmacia:</b> están pensados para un alivio puntual, no para acompañarte todos los días.</p></li>
+      </ul>
+    </div>
+
+    <p class="statement" data-r>Tu cuerpo no necesita otra solución de corto plazo. Necesita <em>un apoyo diario, natural y fácil de mantener.</em><sup>†</sup></p>
+  </div>
+</section>
+
+<!-- ============ LA CAUSA REAL ============ -->
+<section class="sec causa dark">
+  <div class="causa-bg" data-v><img src="assets/hoja.webp" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <p class="eyebrow" data-r>La causa real</p>
+    <h2 class="h2" data-r>La señal inflamatoria <em>oculta</em> que mantiene tus articulaciones bloqueadas</h2>
+    <p class="lead" data-r>Cuando te duelen las articulaciones, tu cuerpo libera dos mensajeros inflamatorios específicos. Casi todo lo que tienes en tu botiquín actúa sobre el equivocado:</p>
+
+    <div class="signals">
+      <article class="signal" data-r>
+        <svg class="sig" viewBox="0 0 200 200" aria-hidden="true">
+          <circle class="ring r1" cx="100" cy="100" r="34"/><circle class="ring r2" cx="100" cy="100" r="58"/><circle class="ring r3" cx="100" cy="100" r="82"/>
+          <circle class="core soft" cx="100" cy="100" r="9"/>
+        </svg>
+        <div>
+          <p class="sig-name">Pros</p>
+          <h3>Prostaglandina ("Pros") — La alarma de incendio.</h3>
+          <p>Piensa en Pros como una alarma de incendio superficial. Cuando tomas un analgésico común de farmacia, este apaga temporalmente la alarma. Te sientes mejor durante unas horas, pero el verdadero incendio sigue ardiendo dentro de tu articulación.</p>
+        </div>
+      </article>
+      <article class="signal hot" data-r>
+        <svg class="sig" viewBox="0 0 200 200" aria-hidden="true">
+          <g class="rays"><path d="M100 18v34M100 148v34M18 100h34M148 100h34M42 42l24 24M134 134l24 24M158 42l-24 24M66 134l-24 24"/></g>
+          <circle class="ring r2" cx="100" cy="100" r="58"/>
+          <circle class="core" cx="100" cy="100" r="26"/>
+        </svg>
+        <div>
+          <p class="sig-name">Leuk</p>
+          <h3>Leucotrieno ("Leuk") — El comandante oculto.</h3>
+          <p>Producido dentro de tu cuerpo por una enzima llamada 5-LOX, Leuk es el verdadero enemigo. Es el comandante que envía señales a los glóbulos blancos para que ataquen la articulación, causando inflamación en los tejidos profundos, rigidez matutina intensa y músculos bloqueados. Mientras la 5-LOX siga produciendo Leuk, tu cuerpo nunca podrá entrar en la fase de recuperación.</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="statement" data-r>Los descubrimientos recientes han revelado que el <em>Sistema Endocannabinoide (SEC)</em> de tu cuerpo es la clave para calmar Leuk desde su origen. No necesitas otra pastilla para silenciar la alarma. <b>Necesitas neutralizar al comandante.</b></p>
+  </div>
+</section>
+
+<!-- ============ EL DESCUBRIMIENTO ============ -->
+<section class="scene dark" data-v>
+  <div class="scene-bg">
+    <video muted loop playsinline preload="none" poster="assets/gota.webp" data-src="assets/gota.mp4" data-src-m="assets/gota-m.mp4"></video>
+  </div>
+  <div class="wrap scene-in">
+    <p class="eyebrow" data-r>El descubrimiento</p>
+    <h2 class="h2" data-r>La única fórmula sublingual de espectro completo que llega hasta donde <em>se produce la rigidez</em></h2>
+    <div class="cols">
+      <p data-r>Después de décadas de investigación botánica, <b>el Dr. Karl Schneider</b> y un equipo de investigadores del laboratorio de Wacker descubrieron un avance natural para las molestias articulares persistentes: apoyar el Sistema Endocannabinoide del cuerpo con un extracto botánico específico y altamente concentrado que calma la respuesta inflamatoria desde su origen.</p>
+      <p data-r>Se trata de liberar tus articulaciones, aliviar la rigidez y recuperar tu vida activa, en lugar de aceptar que "simplemente tienes que aprender a vivir con ello".</p>
+    </div>
+    <div class="present" data-r>
+      <p><b>Presentamos Skaal Ancient Drops.</b> Una fórmula sublingual 100% natural y altamente concentrada que proporciona los compuestos de espectro completo exactos que tu cuerpo necesita para calmar la señal Leuk, aliviar la rigidez matutina y recuperar la comodidad al moverte.</p>
+      <p class="one"><svg class="ic"><use href="#i-drop"/></svg>Un gotero de 1 ml al día, debajo de la lengua durante 90 segundos. <b>Eso es todo lo que necesitas.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LA FÓRMULA ============ -->
+<section class="sec formula">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow" data-r>La fórmula</p>
+      <h2 class="h2" data-r>Una fórmula simple, <em>hecha con cuidado</em></h2>
+      <p class="lead" data-r>Skaal Ancient Drops reúne aceite de cáñamo de espectro completo en un formato sublingual: unas gotas debajo de la lengua, sin cápsulas difíciles de tragar.</p>
+    </div>
+
+    <ul class="nums">
+      <li data-r><b><span data-count="1200" data-sep=".">1.200</span><small>mg</small></b><span>de aceite de cáñamo por frasco</span></li>
+      <li data-r><b><span data-count="13">13</span><small>+</small></b><span>cannabinoides naturales</span></li>
+      <li data-r><b>0,0<small>%</small></b><span>de THC</span></li>
+      <li data-r><b><span data-count="30">30</span><small>ml</small></b><span>un mes de uso diario</span></li>
+    </ul>
+
+    <figure class="label" data-v><img src="assets/etiqueta.webp" alt="Etiqueta de Skaal Ancient Drops" loading="lazy" width="1400" height="824"></figure>
+
+    <ul class="feats">
+      <li data-r><svg class="ic lg"><use href="#i-leaf"/></svg><h3>Espectro completo, no aislado</h3><p>Conserva el perfil natural de la planta, con más de 13 cannabinoides que trabajan en conjunto para ayudar a apoyar la comodidad de las articulaciones.†</p></li>
+      <li data-r><svg class="ic lg"><use href="#i-drop"/></svg><h3>Formato sublingual</h3><p>Las gotas se mantienen debajo de la lengua durante 90 segundos. Fácil de tomar, sin pastillas y sin agua.</p></li>
+      <li data-r><svg class="ic lg"><use href="#i-flask"/></svg><h3>Analizado por terceros</h3><p>Cada lote pasa por un laboratorio independiente que verifica su pureza, su potencia y el 0,0% de THC.</p></li>
+    </ul>
+
+    <ul class="without" data-r>
+      <li>Sin THC</li><li>Sin solventes químicos</li><li>Sin rellenos sintéticos</li><li>Sin OGM</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CÓMO USAR ============ -->
+<section class="sec ritual">
+  <div class="wrap ritual-grid">
+    <figure class="arch ritual-vid">
+      <video muted loop playsinline preload="none" poster="assets/macro.webp" data-src="assets/macro.mp4"></video>
+    </figure>
+    <div>
+      <p class="eyebrow" data-r>Cómo usar</p>
+      <h2 class="h2" data-r>Tu nuevo ritual de <em>90 segundos</em></h2>
+      <p class="lead" data-r>Tan fácil como lavarte los dientes. Elige un momento del día y repítelo siempre a la misma hora.</p>
+
+      <ol class="steps" data-line>
+        <li data-r><span>1</span><div><h3>Llena el gotero</h3><p>Aprieta el gotero y llénalo hasta la marca de 1 ml.</p></div></li>
+        <li data-r><span>2</span><div><h3>Debajo de la lengua</h3><p>Coloca las gotas y mantenlas ahí durante 90 segundos.</p></div></li>
+        <li data-r><span>3</span><div><h3>Traga y sigue tu día</h3><p>Listo. Repite cada día para mantener la constancia.†</p></div></li>
+      </ol>
+
+      <div class="versus" data-r>
+        <div><svg class="ic"><use href="#i-pill"/></svg><h4>Pastillas</h4><p>Pasan por el estómago antes de llegar a la circulación.</p></div>
+        <div class="win"><svg class="ic"><use href="#i-drop"/></svg><h4>Gotas Skaal</h4><p>Se absorben debajo de la lengua, en solo 90 segundos.</p></div>
+      </div>
+      <p class="tip" data-r><b>Tip:</b> deja el frasco junto a tu cepillo de dientes para no olvidarlo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFICIOS ============ -->
+<section class="sec mejora">
+  <div class="wrap">
+    <div class="duo">
+      <div class="duo-txt">
+        <p class="eyebrow" data-r>Un gotero al día</p>
+        <h2 class="h2" data-r>Skaal Ancient Drops <em>mejora...</em></h2>
+        <p class="lead" data-r>Un gotero de 1 ml al día, debajo de la lengua durante 90 segundos. Eso es todo.</p>
+      </div>
+      <figure class="arch a" data-v><img src="assets/nietos.webp" alt="" loading="lazy" width="1200" height="1500"></figure>
+      <figure class="arch b" data-v><img src="assets/caminar.webp" alt="" loading="lazy" width="1200" height="1500"></figure>
+    </div>
+
+    <ul class="grid6">
+      <li data-r><svg class="ic lg"><use href="#i-sun"/></svg><h3>Movilidad por la mañana</h3><p>Levántate de la cama y empieza tu día sin los 10 minutos de calentamiento.</p></li>
+      <li data-r><svg class="ic lg"><use href="#i-walk"/></svg><h3>Confianza al moverte</h3><p>Baja las escaleras, agáchate y muévete con libertad sin miedo a quedarte bloqueado.</p></li>
+      <li data-r><svg class="ic lg"><use href="#i-moon"/></svg><h3>Sueño más profundo</h3><p>Las noches vuelven a ser tuyas, sin molestias persistentes en la cadera, las rodillas o los hombros.</p></li>
+      <li data-r><svg class="ic lg"><use href="#i-sprout"/></svg><h3>Independencia diaria</h3><p>Vuelve a trabajar en el jardín, a caminar y a jugar en el suelo con tus nietos.</p></li>
+      <li data-r><svg class="ic lg"><use href="#i-bolt"/></svg><h3>Energía todo el día</h3><p>Comodidad y energía todo el día, sin picos de dolor ni bajones.</p></li>
+      <li data-r><svg class="ic lg"><use href="#i-mind"/></svg><h3>Mente más clara</h3><p>Pensamiento más claro a medida que desaparece la niebla mental inflamatoria.</p></li>
+    </ul>
+
+    <div class="center cta-row" data-r>
+      <a class="btn btn-ink" href="#skn-oferta">Elegir mi paquete <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <p class="under"><svg class="ic"><use href="#i-shield"/></svg>Garantía de devolución de 365 días</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 COSAS ============ -->
+<section class="sec cinco teal">
+  <div class="wrap cinco-grid">
+    <div class="cinco-head">
+      <p class="eyebrow" data-r>Antes de comprar cualquier suplemento para las articulaciones</p>
+      <h2 class="h2" data-r>Comprueba estas 5 cosas. La mayoría de las marcas fallan en <em>al menos tres.</em></h2>
+      <p class="lead" data-r>Una fórmula botánica para las articulaciones solo funciona si tiene el espectro adecuado, la concentración correcta y una presentación que tu cuerpo pueda absorber. Esta es la lista de verificación que diseñamos Skaal para cumplir:</p>
+    </div>
+    <ol class="five">
+      <li data-r><span class="num">1</span><div><h3>La concentración completa de 1.200 mg por frasco</h3><p>La mayoría de las marcas venden frascos débiles y diluidos de 300 mg a 500 mg para ahorrar dinero. Skaal ofrece 1.200 mg completos de aceite de cáñamo de espectro completo por frasco, para que cada gotero diario de 1 ml proporcione un apoyo real.</p></div></li>
+      <li data-r><span class="num">2</span><div><h3>Espectro completo natural (más de 13 cannabinoides), no compuestos sintéticos aislados</h3><p>Más del 90% de las gotas para las articulaciones del mercado contienen un único compuesto aislado y barato. Nuestra fórmula conserva más de 13 cannabinoides naturales que trabajan juntos para producir el Efecto Séquito completo.</p></div></li>
+      <li data-r><span class="num">3</span><div><h3>Gotero de aceite sublingual, no una tableta seca</h3><p>Una tableta o cápsula seca se descompone en tu estómago. El gotero líquido de Skaal se absorbe directamente debajo de la lengua en 90 segundos.</p></div></li>
+      <li data-r><span class="num">4</span><div><h3>Extracción limpia con CO2 y cero THC</h3><p>Extraído sin solventes químicos agresivos y refinado hasta alcanzar un 0,0% de THC. Suave para el estómago y seguro para el uso diario, sin ningún efecto psicoactivo.</p></div></li>
+      <li data-r><span class="num">5</span><div><h3>Analizado por terceros, con un certificado que lo demuestra</h3><p>Cada lote es analizado por un laboratorio independiente para verificar su pureza, potencia y ausencia de THC. Consulta el Certificado de Análisis (COA).</p></div></li>
+    </ol>
+    <ul class="without light" data-r>
+      <li>100% de origen vegetal y natural</li><li>Sin rellenos ni aditivos sintéticos</li><li>Fabricado en EE. UU. · cGMP</li><li>Cero THC · Sin OGM</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PRUEBA SOCIAL ============ -->
+<section class="sec prueba">
+  <div class="wrap">
+    <div class="center">
+      <h2 class="h2" data-r>Más de <em>58.000</em> estadounidenses vuelven a moverse libremente, dormir profundamente y llevar una vida activa gracias a Skaal</h2>
+      <p class="lead" data-r>Descubre cómo están dejando atrás las mañanas con rigidez, durmiendo toda la noche y recuperando su independencia, sin cremas grasosas, pastillas inútiles con compuestos aislados ni aceptar que "es solo por la edad".</p>
+    </div>
+
+    <div class="stats">
+      <div class="stats-head" data-r><h3 class="h3">Los números <em>hablan por sí solos</em></h3><p>Encuestamos a usuarios de Skaal. Esto es lo que experimentaron:</p></div>
+      <ul>
+        <li data-r><svg class="dial" viewBox="0 0 120 120" style="--v:.92"><circle cx="60" cy="60" r="54"/><circle class="arc" cx="60" cy="60" r="54" pathLength="1"/></svg><b><span data-count="92">92</span>%</b><p>de los usuarios reportaron una reducción drástica de la rigidez matutina</p></li>
+        <li data-r><svg class="dial" viewBox="0 0 120 120" style="--v:.88"><circle cx="60" cy="60" r="54"/><circle class="arc" cx="60" cy="60" r="54" pathLength="1"/></svg><b><span data-count="88">88</span>%</b><p>de los usuarios experimentaron un enorme aumento de su independencia diaria y facilidad de movimiento</p></li>
+        <li data-r><svg class="dial" viewBox="0 0 120 120" style="--v:.94"><circle cx="60" cy="60" r="54"/><circle class="arc" cx="60" cy="60" r="54" pathLength="1"/></svg><b><span data-count="94">94</span>%</b><p>de los usuarios disfrutaron de un sueño más profundo y sin interrupciones, sin que las molestias articulares los despertaran</p></li>
+      </ul>
+      <p class="fine">*Basado en una encuesta a clientes que usan Skaal. Los resultados individuales pueden variar.</p>
+    </div>
+
+    <div class="reviews">
+      <div class="rev-head" data-r>
+        <p class="eyebrow">Reseñas</p>
+        <h3 class="h3">Lo que dicen <em>nuestros clientes</em></h3>
+        <p>Personas reales que incorporaron Skaal Ancient Drops a su rutina diaria.</p>
+        <div class="score"><b>4.8</b><div><span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><small>basado en 3.463 reseñas</small></div></div>
+      </div>
+      <figure class="rev" data-r>
+        <span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <blockquote>"Es la primera vez que escribo una reseña sobre un producto. Probé todas las cremas y pomadas, pero casi no sentí alivio. La primera semana que usé Skaal, la rigidez de mi mano empezó a desaparecer. Estoy convencida."</blockquote>
+        <figcaption><img src="assets/sophie.webp" alt="" width="44" height="44" loading="lazy"><span><b>Sophie M.</b>Utah · Compradora verificada</span></figcaption>
+      </figure>
+      <figure class="rev" data-r>
+        <span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <blockquote>"Desde que empecé a tomar Skaal, todo cambió. Volví a pasar horas de rodillas trabajando en el jardín. Esta fórmula me devolvió mi independencia."</blockquote>
+        <figcaption><i class="mono">HB</i><span><b>Hope B.</b>Florida · Compradora verificada</span></figcaption>
+      </figure>
+      <p class="fine">*Los resultados individuales pueden variar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESPECIALISTA ============ -->
+<section class="sec doctor">
+  <div class="wrap doctor-grid">
+    <figure class="arch" data-v><img src="assets/doctor.webp" alt="Dr. Karl Schneider" loading="lazy" width="900" height="900"></figure>
+    <div>
+      <p class="eyebrow" data-r>La opinión del especialista</p>
+      <h2 class="h2" data-r>"La rigidez articular no tiene por qué <em>limitar tu vida diaria.</em>"</h2>
+      <p class="quote" data-r>"Los problemas articulares, como la rigidez al despertar, el sueño interrumpido y la dificultad para realizar actividades cotidianas, pueden afectar profundamente la calidad de vida. El sistema endocannabinoide participa en la regulación de diferentes procesos del organismo, incluida la respuesta inflamatoria. La fórmula sublingual de Skaal contiene 1.200 mg y más de 13 cannabinoides que actúan de manera sinérgica. Su formato permite la absorción de los compuestos a través de la mucosa oral."</p>
+      <p class="sign" data-r><b>Dr. Karl Schneider</b>Investigador de Movilidad Articular e Inflamación Celular</p>
+      <a class="btn btn-ink" href="#buynow2" data-r>Prueba Skaal Ancient Drops <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TODAVÍA NO HAS TERMINADO ============ -->
+<section class="scene tall dark jardin" data-v>
+  <div class="scene-bg">
+    <video muted loop playsinline preload="none" poster="assets/jardin.webp" data-src="assets/jardin.mp4" data-src-m="assets/jardin-m.mp4" data-poster-m="assets/jardin-m.webp"></video>
+  </div>
+  <div class="wrap scene-in bottom">
+    <h2 class="h2 xl" data-r>Todavía no has terminado <em>de moverte.</em></h2>
+    <p class="lead" data-r>Porque las cosas que amas no deberían depender de cómo se sienten tus articulaciones hoy.</p>
+  </div>
+</section>
+<section class="sec imagina dark">
+  <div class="wrap narrow">
+    <p data-r>Imagina despertarte mañana por la mañana y simplemente levantarte de la cama. Sin respirar profundamente para prepararte. Sin anticipar la rigidez. Solo ponerte de pie y comenzar tu día.</p>
+    <p data-r>Imagina decir "sí" cuando tus nietos te pidan jugar en el suelo, o volver a cuidar tu jardín y salir a caminar por las mañanas, sabiendo que no tendrás que pagar el precio con una rigidez insoportable al día siguiente.</p>
+    <p data-r>Cuando calmas la señal inflamatoria Leuk desde su origen, no estás simplemente ocultando el dolor superficial: estás quitándole los frenos a tu vida. <em>La libertad de movimiento comienza con un simple gotero diario.</em></p>
+  </div>
+</section>
+
+<!-- ============ QUÉ PUEDES ESPERAR ============ -->
+<section class="sec camino">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow" data-r>Qué puedes esperar</p>
+      <h2 class="h2" data-r>Tu camino hacia la verdadera <em>libertad de movimiento</em></h2>
+      <p class="lead" data-r>Calmar la inflamación celular profunda requiere constancia diaria a medida que los cannabinoides de espectro completo se acumulan en tus receptores. Esto es lo que puedes esperar:</p>
+    </div>
+    <ol class="phases" data-line>
+      <li data-r><span class="when">Días 1 al 7</span><h3>El despertar</h3><p>Al mantener tu dosis diaria de 1 ml debajo de la lengua durante 90 segundos, los más de 13 cannabinoides comienzan a absorberse directamente en tu organismo. Muchos usuarios notan una agradable sensación de relajación muscular, noches más tranquilas y una ligera disminución de la rigidez matutina.</p></li>
+      <li data-r><span class="when">Días 14 al 30</span><h3>El impulso</h3><p>A medida que el apoyo de espectro completo se acumula en tu Sistema Endocannabinoide y calma la señal Leuk, los movimientos se vuelven notablemente más fluidos. Levantarte de una silla, agacharte y subir o bajar escaleras se siente más seguro y natural.</p></li>
+      <li data-r><span class="when">Días 60 al 90+</span><h3>La libertad</h3><p>Por eso la mayoría de los clientes eligen los paquetes de 3 y 5 frascos. El bienestar profundo de las articulaciones se consolida, la rigidez matutina pasa a segundo plano y puedes volver por completo a tu estilo de vida activo e independiente.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ COMPARATIVA ============ -->
+<section class="sec compara">
+  <div class="wrap narrow">
+    <div class="center">
+      <p class="eyebrow" data-r>Antes de comprar</p>
+      <h2 class="h2" data-r>Por qué elegir <em>Skaal</em></h2>
+      <p class="lead" data-r>No todos los productos para las articulaciones son iguales. Compara antes de decidir.</p>
+    </div>
+    <div class="table" data-r>
+      <div class="tr th"><span></span><span class="us"><img src="assets/logo-cream.png" alt="Skaal"></span><span>Otras marcas</span></div>
+      <div class="tr"><span>Concentración por frasco</span><span class="us"><b>1.200 mg</b></span><span>300–500 mg</span></div>
+      <div class="tr"><span>Espectro completo (13+ cannabinoides)</span><span class="us"><svg class="ic"><use href="#i-check"/></svg></span><span><svg class="ic"><use href="#i-x"/></svg></span></div>
+      <div class="tr"><span>Formato sublingual</span><span class="us"><svg class="ic"><use href="#i-check"/></svg></span><span>Pastillas</span></div>
+      <div class="tr"><span>Extracción limpia con CO2</span><span class="us"><svg class="ic"><use href="#i-check"/></svg></span><span>Varía</span></div>
+      <div class="tr"><span>Cero THC verificado</span><span class="us"><svg class="ic"><use href="#i-check"/></svg></span><span>Varía</span></div>
+      <div class="tr"><span>Análisis independiente por lote</span><span class="us"><svg class="ic"><use href="#i-check"/></svg></span><span>Varía</span></div>
+      <div class="tr"><span>Garantía de devolución</span><span class="us"><b>365 días</b></span><span>Varía</span></div>
+    </div>
+    <div class="center cta-row" data-r>
+      <a class="btn btn-ink" href="#skn-oferta">Elegir mi paquete <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <p class="under"><svg class="ic"><use href="#i-shield"/></svg>Garantía de devolución de 365 días</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFERTA FINAL ============ -->
+<section class="sec oferta dark" id="buynow2">
+  <div class="oferta-bg" data-v><img src="assets/oro.webp" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow" data-r>Oferta especial</p>
+      <h2 class="h2" data-r>¡Oferta especial <em>disponible ahora!</em></h2>
+      <p class="lead" data-r>Únete a más de 58.000 personas que eligieron el camino natural hacia la movilidad. Pide Skaal Ancient Drops hoy sin riesgo y recibirás:</p>
+    </div>
+    <ul class="ticks two" data-r>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>Hasta 89% de descuento</b> en tu pedido (1.200 mg de aceite de cáñamo de espectro completo por frasco)</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>Más de 13 cannabinoides</b> con cero THC (0,0%), no psicoactivo</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>Envío GRATIS</b> en todos los paquetes (1, 3 o 5 frascos)</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>Compra 100% única</b>, nunca suscripciones ocultas ni cargos recurrentes</span></li>
+      <li><svg class="ic"><use href="#i-check"/></svg><span><b>Garantía completa</b> de devolución de 365 días</span></li>
+    </ul>
+
+    <div class="cards" data-packs>
+      <button class="card" type="button" data-i="0" data-r>
+        <img src="assets/kit-1.webp" alt="" loading="lazy">
+        <h3>1 frasco</h3><p class="sub">Para 30 días</p>
+        <p class="per"><b>$29.00</b>/frasco</p>
+        <p class="tot"><s>$179.00</s> $29.00 <i>Ahorras 84%</i></p>
+        <p class="ship"><svg class="ic"><use href="#i-check"/></svg>Envío gratis</p>
+      </button>
+      <button class="card on" type="button" data-i="1" data-r>
+        <i class="tag">Más popular</i>
+        <img src="assets/kit-3.webp" alt="" loading="lazy">
+        <h3>3 frascos</h3><p class="sub">Compra 2, llévate 1 gratis · 90 días</p>
+        <p class="per"><b>$23.33</b>/frasco</p>
+        <p class="tot"><s>$537.00</s> $69.99 <i>Ahorras 87%</i></p>
+        <p class="ship"><svg class="ic"><use href="#i-check"/></svg>Envío gratis</p>
+      </button>
+      <button class="card" type="button" data-i="2" data-r>
+        <i class="tag quiet">Mejor valor</i>
+        <img src="assets/kit-5.webp" alt="" loading="lazy">
+        <h3>5 frascos</h3><p class="sub">Compra 3, llévate 2 gratis · 150 días</p>
+        <p class="per"><b>$19.99</b>/frasco</p>
+        <p class="tot"><s>$895.00</s> $99.99 <i>Ahorras 89%</i></p>
+        <p class="ship"><svg class="ic"><use href="#i-check"/></svg>Envío gratis</p>
+      </button>
+    </div>
+
+    <div class="center" data-r>
+      <p class="today">Solo hoy: <b data-price>$69.99</b></p>
+      <a class="btn btn-amber big" data-cta href="https://tracking.jointtrick.com/click/2">Compra ahora y ahorra hasta 89% <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <ul class="pay"><li>VISA</li><li>Mastercard</li><li>AMEX</li><li>PayPal</li><li>Discover</li></ul>
+      <p class="fine"><svg class="ic"><use href="#i-lock"/></svg>Todas las transacciones son seguras y están encriptadas. Envío rápido y gratis desde nuestras instalaciones en EE. UU.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GARANTÍA ============ -->
+<section class="sec garantia">
+  <div class="wrap garantia-grid">
+    <div class="seal" data-v aria-hidden="true">
+      <svg viewBox="0 0 240 240">
+        <defs><path id="sealp" d="M120 120m-96 0a96 96 0 1 1 192 0a96 96 0 1 1-192 0"/></defs>
+        <circle cx="120" cy="120" r="118" class="s1"/><circle cx="120" cy="120" r="74" class="s2"/>
+        <g class="spin"><text textLength="596" lengthAdjust="spacing"><textPath href="#sealp" startOffset="0" textLength="596" lengthAdjust="spacing">GARANTÍA DE DEVOLUCIÓN DE DINERO · 100% LIBRE DE RIESGOS ·</textPath></text></g>
+        <text x="120" y="126" class="big">365</text><text x="120" y="152" class="sm">DÍAS</text>
+      </svg>
+    </div>
+    <div>
+      <p class="eyebrow" data-r>Nuestra sólida garantía de devolución de dinero de 365 días</p>
+      <h2 class="h2" data-r>Prueba Skaal durante 365 días. <em>100% libre de riesgos.</em></h2>
+      <p data-r>Sabemos que probablemente te han decepcionado las cremas grasosas, las pastillas genéricas para las articulaciones y los analgésicos de alivio temporal en el pasado. Por eso asumimos <b>el 100% del riesgo.</b></p>
+      <p data-r>Cuando pides Skaal Ancient Drops hoy, tienes 365 días completos para probarlo por ti mismo. Toma un gotero de 1 ml debajo de la lengua todos los días. Experimenta lo mucho más fácil que se siente levantarte de la cama por la mañana, bajar las escaleras, trabajar en el jardín y dormir toda la noche.</p>
+      <p data-r>Si no sientes una mejora drástica en el bienestar de tus articulaciones y en tu movilidad diaria durante todo un año, simplemente envía un correo electrónico a nuestro equipo de atención al cliente y te devolveremos <b>el 100% del precio de tu compra, sin complicaciones y sin hacer preguntas.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec faq">
+  <div class="wrap narrow">
+    <div class="center">
+      <p class="eyebrow" data-r>¿Dudas?</p>
+      <h2 class="h2" data-r>Preguntas <em>frecuentes</em></h2>
+    </div>
+    <div class="acc big" data-r>
+      <details open><summary><i>01</i>¿Skaal Ancient Drops me hará sentir "drogado"?<svg class="ic"><use href="#i-plus"/></svg></summary><p>No. La fórmula contiene 0,0% de THC, verificado por un Certificado de Análisis (COA) independiente. No es psicoactiva y no causa confusión mental.</p></details>
+      <details><summary><i>02</i>¿Qué contiene exactamente cada frasco?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Cada frasco de 30 ml contiene 1.200 mg de aceite de cáñamo de espectro completo, con más de 13 cannabinoides naturales, extraído con CO2 y sin solventes químicos.</p></details>
+      <details><summary><i>03</i>¿Cómo debo usar Skaal?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Llena el gotero hasta la marca de 1 ml, coloca las gotas debajo de la lengua, mantenlas durante 90 segundos y traga. Una vez al día, siempre a la misma hora.</p></details>
+      <details><summary><i>04</i>¿Cuántas dosis contiene cada frasco?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Cada frasco de 30 ml rinde 30 dosis de 1 ml: un mes de uso diario.</p></details>
+      <details><summary><i>05</i>¿Cuánto tiempo tardaré en notar una diferencia?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Cada cuerpo es diferente y los resultados individuales pueden variar. La clave es la constancia: úsalo todos los días. Por eso la mayoría elige los paquetes de 3 o 5 frascos.</p></details>
+      <details><summary><i>06</i>¿Puedo tomarlo junto con mis medicamentos?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Si tomas algún medicamento, estás embarazada, amamantando o tienes alguna condición de salud, consulta a tu médico antes de empezar cualquier suplemento.</p></details>
+      <details><summary><i>07</i>¿Cómo debo almacenar mis frascos?<svg class="ic"><use href="#i-plus"/></svg></summary><p>En un lugar fresco y seco, lejos de la luz directa del sol, con el gotero bien cerrado. Mantener fuera del alcance de los niños.</p></details>
+      <details><summary><i>08</i>¿Es una suscripción? ¿Me volverán a cobrar?<svg class="ic"><use href="#i-plus"/></svg></summary><p>No. Es una compra 100% única. Nunca hay envíos automáticos ni cargos recurrentes ocultos.</p></details>
+      <details><summary><i>09</i>¿Qué pasa si Skaal no funciona para mí?<svg class="ic"><use href="#i-plus"/></svg></summary><p>Tienes 365 días para probarlo. Si no estás satisfecho, escríbenos a hello@helpskaal.com y te devolvemos tu dinero.</p></details>
+    </div>
+    <div class="center cta-row" data-r>
+      <a class="btn btn-ink" href="#skn-oferta">Elegir mi paquete <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot dark">
+  <div class="wrap narrow">
+    <img src="assets/logo-cream.png" alt="Skaal" class="foot-logo" loading="lazy">
+    <p>Para cualquier consulta de soporte, comunícate con nuestro equipo a través del correo electrónico: <a href="mailto:hello@helpskaal.com">hello@helpskaal.com</a></p>
+    <p class="fine">Estas declaraciones no han sido evaluadas por la Administración de Alimentos y Medicamentos de Estados Unidos (FDA). Nuestros productos no están destinados a diagnosticar, tratar, curar ni prevenir ninguna enfermedad. Los resultados individuales pueden variar. Consulta a tu proveedor de atención médica si tienes problemas de salud persistentes.</p>
+    <nav><a href="https://jointtrick.com/privacy-policies/">Políticas de Privacidad</a><a href="https://jointtrick.com/support/">Soporte</a><a href="https://jointtrick.com/terms-of-service/">Términos de Servicio</a></nav>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <div><b>Skaal Ancient Drops</b><small>Garantía de 365 días</small></div>
+  <a class="btn btn-amber" href="#skn-oferta">Elegir mi paquete</a>
+</div>
+
+<script src="assets/lp.js?v=r4"></script>
+</body>
+</html>
